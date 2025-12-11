@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>الأدوات — حماية.نــت</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand"><h1>حماية.نــت</h1></div>
+      <nav class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="threats.html">التهديدات</a>
+        <a href="tools.html" class="active">الأدوات</a>
+        <a href="quiz.html">الاختبار</a>
+        <a href="contact.html">تواصل</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>الأدوات التفاعلية</h2>
+
+    <section class="card tool" id="password-generator">
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+        <div style="flex:1;min-width:220px">
+          <h3>مولد كلمة المرور</h3>
+          <div class="form-row">
+            <label>الطول: <input id="pg-length" type="number" min="8" max="64" value="16"></label>
+            <label><input id="pg-upper" type="checkbox" checked> أحرف كبيرة</label>
+            <label><input id="pg-lower" type="checkbox" checked> أحرف صغيرة</label>
+            <label><input id="pg-digits" type="checkbox" checked> أرقام</label>
+            <label><input id="pg-symbols" type="checkbox" checked> رموز</label>
+          </div>
+          <div class="result-row">
+            <input id="pg-result" readonly placeholder="اضغط توليد" style="flex:1" />
+            <button id="pg-generate" class="btn">توليد</button>
+            <button id="pg-copy" class="btn outline">نسخ</button>
+          </div>
+          <p class="muted">نوصي بحفظ كلمات المرور في مدير موثوق.</p>
+        </div>
+
+        <img src="photo/phto4.jpg" alt="Password tools" class="tools-illustration">
+      </div>
+    </section>
+
+    <section class="card tool" id="password-checker">
+      <h3>فاحص قوة كلمة المرور</h3>
+      <div class="form-row">
+        <input id="pc-input" type="password" placeholder="اكتب كلمة المرور لفحصها" />
+      </div>
+      <div class="pc-output">
+        <div id="pc-score" class="score">—</div>
+        <div class="level" id="pc-level">—</div>
+      </div>
+      <p class="muted">الفحص يتم محلياً فقط.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><p>© 2025 منصة حماية.نــت</p></div></footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/tools.js"></script>
+</body>
+</html>
